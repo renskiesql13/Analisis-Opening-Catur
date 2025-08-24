@@ -1,0 +1,16 @@
+# Panduan Kontribusi
+
+Terima kasih atas minat Anda untuk berkontribusi pada proyek Analisis Pembukaan Catur ini! Setiap kontribusi sangat kami hargai.
+
+## Cara Melaporkan Bug
+Jika Anda menemukan bug atau masalah, silakan buka "Issue" baru di halaman GitHub. Mohon sertakan deskripsi yang jelas tentang masalah tersebut dan, jika memungkinkan, langkah-langkah untuk mereproduksinya.
+
+## Mengajukan Perubahan atau Fitur Baru
+Jika Anda ingin menambahkan fitur atau perbaikan pada kode, silakan ikuti langkah-langkah berikut:
+1.  **Fork** repositori ini ke akun Anda.
+2.  Buat **branch baru** untuk perubahan Anda (`git checkout -b fitur/nama-fitur-baru`).
+3.  Lakukan perubahan atau penambahan kode Anda di branch tersebut.
+4.  Pastikan kode Anda berjalan tanpa error.
+5.  Buat **Pull Request** ke branch `main` dari repositori ini.
+
+Kami akan meninjau Pull Request Anda sesegera mungkin.
